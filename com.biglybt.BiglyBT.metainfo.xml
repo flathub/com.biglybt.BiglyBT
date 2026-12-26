@@ -59,7 +59,31 @@
   <releases>
     <release version="v4.2.0.0" date="2026-11-19">
       <url type="details">https://github.com/BiglySoftware/BiglyBT/releases/tag/v4.2.0.0</url>
-      <description></description>
+      <description>
+          <ul>
+              <li>Improved upload performance</li>
+              <li>Added configurable startup delay before checking if backup required [Parg]</li>
+              <li>Option to use original torrent names rather than download names [Parg]</li>
+              <li>Added option to disable socks data proxies by Peer Set membership [Parg]</li>
+              <li>Added option to specify peers that match a Peer Set as LAN local [Parg]</li>
+              <li>Add a peer set tag selector [Parg]</li>
+              <li>Added tag-specific min active download speed setting [Parg]</li>
+              <li>Added Files View menu option to export selected files [Parg]</li>
+              <li>Added option to set filter debounce delay [Parg]</li>
+              <li>Added default filter prefix to Library [Parg]</li>
+              <li>Added column filter support to Library; support multi columns [Parg]</li>
+              <li>Added View->Sidebar-> submenu when Sidebar not visible [Parg]</li>
+              <li>Added an option to add new entries to dashboard if sidebar hidden [Parg]</li>
+              <li>Added colour scheme presets [Parg]</li>
+              <li>Add some numeric indicator support to dashboard tab entries [Parg]</li>
+              <li>Support tab folder images in dashboard [Parg]</li>
+              <li>Add Notifications tab header support [Parg]</li>
+              <li>Support "vitality indicators" in dashboard tabs [Parg]</li>
+              <li>Support tab header numerics for MyTracker and MyShares [Parg]</li>
+              <li>Added a preset reset button [Parg]</li>
+              <li>Show the total number of chats in sidebar and chat overview [Parg]</li>
+          </ul>
+      </description>
     </release>
     <release version="v4.1.0.0" date="2026-05-20">
     <url type="details">https://www.tumblr.com/biglybt/817132575194857472/41-released</url>
